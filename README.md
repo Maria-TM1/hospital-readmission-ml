@@ -1,7 +1,7 @@
 # Hospital Readmission · An Honest Model Comparison
 
 **Nine models, one clean protocol: how much can 30-day hospital readmission really be predicted, and does model complexity help?**
-Master's in Artificial Intelligence · UDIT · Mathematics & Statistics applied to AI · 2026
+Master's in Artificial Intelligence · UDIT · Machine Learning · 2026
 
 ![R](https://img.shields.io/badge/R-4.6-276DC3?logo=r&logoColor=white)
 ![tidymodels](https://img.shields.io/badge/tidymodels-recipes%20%C2%B7%20tune-1F65A6)
