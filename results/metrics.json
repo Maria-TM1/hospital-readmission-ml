@@ -1,0 +1,198 @@
+{
+  "n_rows": 10000,
+  "n_train": 7999,
+  "n_test": 2001,
+  "readmission_rate": 0.2707,
+  "models": [
+    {
+      "model": "Lasso logistic",
+      "cv_auc": 0.5675,
+      "test_auc": 0.5921,
+      "auc_low": 0.5647,
+      "auc_high": 0.6197,
+      "accuracy_0.5": 0.7291,
+      "sens_0.5": 0,
+      "bal_acc_thr": 0.5628,
+      "sens_thr": 0.3635,
+      "spec_thr": 0.7622,
+      "brier": 0.1937
+    },
+    {
+      "model": "Logistic regression",
+      "cv_auc": 0.5573,
+      "test_auc": 0.5887,
+      "auc_low": 0.5599,
+      "auc_high": 0.6166,
+      "accuracy_0.5": 0.7291,
+      "sens_0.5": 0,
+      "bal_acc_thr": 0.5648,
+      "sens_thr": 0.3653,
+      "spec_thr": 0.7642,
+      "brier": 0.1936
+    },
+    {
+      "model": "XGBoost",
+      "cv_auc": 0.5733,
+      "test_auc": 0.5854,
+      "auc_low": 0.5566,
+      "auc_high": 0.6124,
+      "accuracy_0.5": 0.7291,
+      "sens_0.5": 0,
+      "bal_acc_thr": 0.5659,
+      "sens_thr": 0.4354,
+      "spec_thr": 0.6964,
+      "brier": 0.1947
+    },
+    {
+      "model": "Decision tree",
+      "cv_auc": 0.5664,
+      "test_auc": 0.5836,
+      "auc_low": 0.5589,
+      "auc_high": 0.6084,
+      "accuracy_0.5": 0.7286,
+      "sens_0.5": 0.0037,
+      "bal_acc_thr": 0.5843,
+      "sens_thr": 0.5443,
+      "spec_thr": 0.6244,
+      "brier": 0.1941
+    },
+    {
+      "model": "Random forest",
+      "cv_auc": 0.5661,
+      "test_auc": 0.58,
+      "auc_low": 0.553,
+      "auc_high": 0.6081,
+      "accuracy_0.5": 0.7291,
+      "sens_0.5": 0,
+      "bal_acc_thr": 0.5471,
+      "sens_thr": 0.3395,
+      "spec_thr": 0.7546,
+      "brier": 0.1948
+    },
+    {
+      "model": "Neural network",
+      "cv_auc": 0.5562,
+      "test_auc": 0.5799,
+      "auc_low": 0.5527,
+      "auc_high": 0.6086,
+      "accuracy_0.5": 0.7286,
+      "sens_0.5": 0,
+      "bal_acc_thr": 0.5445,
+      "sens_thr": 0.3358,
+      "spec_thr": 0.7533,
+      "brier": 0.2089
+    },
+    {
+      "model": "SVM (RBF)",
+      "cv_auc": 0.5325,
+      "test_auc": 0.5383,
+      "auc_low": 0.5108,
+      "auc_high": 0.5655,
+      "accuracy_0.5": 0.7291,
+      "sens_0.5": 0,
+      "bal_acc_thr": 0.504,
+      "sens_thr": 0.2768,
+      "spec_thr": 0.7313,
+      "brier": 0.1971
+    },
+    {
+      "model": "KNN",
+      "cv_auc": 0.5381,
+      "test_auc": 0.5295,
+      "auc_low": 0.5017,
+      "auc_high": 0.558,
+      "accuracy_0.5": 0.7291,
+      "sens_0.5": 0,
+      "bal_acc_thr": 0.5159,
+      "sens_thr": 0.345,
+      "spec_thr": 0.6868,
+      "brier": 0.1975
+    },
+    {
+      "model": "Majority class",
+      "cv_auc": 0.5,
+      "test_auc": 0.5,
+      "auc_low": 0.5,
+      "auc_high": 0.5,
+      "accuracy_0.5": 0.7291,
+      "sens_0.5": 0,
+      "bal_acc_thr": 0.5,
+      "sens_thr": 1,
+      "spec_thr": 0,
+      "brier": 0.1975
+    }
+  ],
+  "tuning": {
+    "Majority class": {
+      "cv_auc": 0.5,
+      "best_params": [],
+      "seconds": 2
+    },
+    "Logistic regression": {
+      "cv_auc": 0.5573,
+      "best_params": [],
+      "seconds": 2
+    },
+    "Lasso logistic": {
+      "cv_auc": 0.5675,
+      "best_params": {
+        "penalty": 0.01
+      },
+      "seconds": 4
+    },
+    "Decision tree": {
+      "cv_auc": 0.5664,
+      "best_params": {
+        "cost_complexity": 0.0001,
+        "tree_depth": 4
+      },
+      "seconds": 19
+    },
+    "Random forest": {
+      "cv_auc": 0.5661,
+      "best_params": {
+        "mtry": 2,
+        "min_n": 50
+      },
+      "seconds": 180
+    },
+    "XGBoost": {
+      "cv_auc": 0.5733,
+      "best_params": {
+        "min_n": 22,
+        "tree_depth": 2,
+        "learn_rate": 0.0032
+      },
+      "seconds": 89
+    },
+    "KNN": {
+      "cv_auc": 0.5381,
+      "best_params": {
+        "neighbors": 151
+      },
+      "seconds": 42
+    },
+    "SVM (RBF)": {
+      "cv_auc": 0.5325,
+      "best_params": {
+        "cost": 0.25,
+        "rbf_sigma": 0.1
+      },
+      "seconds": 647
+    },
+    "Neural network": {
+      "cv_auc": 0.5562,
+      "best_params": {
+        "hidden_units": 2,
+        "penalty": 1
+      },
+      "seconds": 126
+    }
+  },
+  "flipped_event_level_auc_logistic": 0.4113,
+  "best_vs_logistic": {
+    "best": "Lasso logistic",
+    "auc_diff": 0.0032,
+    "ci": [-0.01, 0.0162]
+  }
+}
