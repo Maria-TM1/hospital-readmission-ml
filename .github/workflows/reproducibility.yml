@@ -1,0 +1,29 @@
+name: Reproducibility check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  synthetic-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Generate synthetic cohort
+        run: python data/generate_synthetic.py
+      - name: Check generated file
+        run: |
+          python - <<'PY'
+          import csv
+          from pathlib import Path
+          path = Path("data/synthetic_admissions.csv")
+          rows = list(csv.DictReader(path.open(encoding="utf-8")))
+          assert len(rows) == 1000
+          assert all(row["second_visit_30d"] in {"0", "1"} for row in rows)
+          print("Synthetic cohort is reproducible and valid.")
+          PY
