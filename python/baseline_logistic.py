@@ -1,4 +1,5 @@
 """Train an interpretable baseline on the synthetic cohort."""
+# Deterministic smoke-test baseline; metrics are printed for CI verification.
 from pathlib import Path
 import sys
 import pandas as pd
